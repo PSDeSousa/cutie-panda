@@ -1,0 +1,190 @@
+/********************* Variables ************************/
+
+:root {
+  --primary-color: #EEEADE;
+  --secondary-color:#758478;
+  --info-color:#E7A05A;
+  --alert-color:#E75A5A;
+  --light-color:#FFFFFF;
+  --dark-color:#000000;
+
+  --primary-font:'Inter Regular', sans-serif;
+  --secondary-font:'Inter Bold', sans-serif;
+}
+
+/********************* Typo ************************/
+
+
+
+/**
+**************** Polices *******************************************************
+**/
+
+/********** Inter ******************************/
+/** Inter Regular**/
+@font-face{
+    font-family:'Inter Regular';
+    src:url('../fonts/Inter_18pt-Regular.ttf')
+}
+/** Inter Bold**/
+@font-face{
+    font-family:'Inter Bold';
+    src:url('../fonts/Inter_18pt-Bold.ttf')
+}
+
+
+h1{
+  font-family: var(--secondary-font);
+  font-size:1.1rem;
+  color: var(--light-color);
+  background-color: var(--secondary-color);
+  margin-top: 2.5rem;
+  padding: 0.5rem 2rem 0.5rem 2rem; 
+  text-align:left;
+}
+
+h2{
+  font-family: var(--primary-font);
+  font-size:1.5rem;
+}
+
+h3{
+  font-family: var(--primary-font);
+  font-size:1.2rem;
+}
+
+h4{
+  width:100%;
+  font-family: var(--primary-font);
+  font-size:1rem;
+}
+
+p{
+  font-family: var(--primary-font);
+  font-size:1rem;
+}
+
+span{
+  font-family: var(--secondary-font);
+  font-size:1rem;
+}
+
+a{
+  text-decoration: none;
+}
+
+/********************* Général ************************/
+
+
+.container-fluide{
+  max-width:500px;
+  min-height: 100vh;
+  background-color: var(--primary-color);
+  position:relative;
+  padding-top:1rem;
+  img{
+    width : 17rem;
+  }
+}
+
+
+.container{
+  width:86%;
+  margin:auto;
+  margin-top:1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items:center;
+}
+
+.block{
+  width:90%;
+  margin: 1rem auto 1rem auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items:center;
+}
+
+ul{
+  padding:0;
+  li{
+    list-style: none;
+  }
+}
+
+.title{
+  width:100%;
+  display:flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content : start;
+  gap:1rem;
+  margin-top:3rem;
+  margin-bottom:2rem;
+}
+
+.line-text{
+  width:100%;
+  text-align:left;
+}
+
+/*********************** images ******************************/
+
+.bambou{
+  background-image: url("/images/bambous.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+}
+
+
+
+/********************* Buttons ************************/
+
+.primary-button{
+  background-color: var(--secondary-color);
+  margin: 0.5rem;
+  font-family: var(--secondary-font);
+  color:var(--light-color);
+  border-radius : 8px;
+  border:none;
+}
+
+.transparent{
+  background-color: transparent;
+  border-color: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+/*********************** barres ******************************/
+
+.bar-list{
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  .bar-row{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 1rem;
+    margin:0.5rem;
+    .bar{
+      width : calc(100% - 24px - 1rem);
+      height: 24px;
+      border-radius: 6px;
+      border : 2px solid var(--secondary-color);
+      .left-bar{
+        height:24px;
+        max-width:100%;
+      }
+    }
+  }
+}
