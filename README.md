@@ -31,8 +31,8 @@ projet-cutie-panda/
 │   │   └── components/     # Composants
 │   │   └── contextes/      # Contextes
 │   └── index.css           # Fichier CSS
-│   └── main.jsx            # Fichier CSS
-│   └── app.jsx             # Fichier CSS
+│   └── main.jsx            # Fichier point d'entrée de l'appli
+│   └── app.jsx             # Fichier racine de l'appli
 ├── index.html              # Page d'accueil
 └── README.md               # Documentation du projet
 
