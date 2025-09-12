@@ -6,7 +6,7 @@ export default function BarList() {
     const { stat, isOrange, isRouge, statFeatures } = usePerso();
     // On transforme l'objet en tableau pour le parcourir
     let statTab = Object.entries(stat);
-
+    
 
     return (
         <div className="bar-list">
